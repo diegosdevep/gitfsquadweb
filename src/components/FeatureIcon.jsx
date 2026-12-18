@@ -13,7 +13,7 @@ import {
   Users,
   VenetianMask,
   Wallet,
-} from "lucide-react";
+} from 'lucide-react';
 
 const iconos = {
   link: Link2,
@@ -35,5 +35,5 @@ const iconos = {
 
 export default function FeatureIcon({ nombre, size = 17 }) {
   const Icono = iconos[nombre] ?? Link2;
-  return <Icono size={size} strokeWidth={2.2} aria-hidden="true" />;
+  return <Icono size={size} strokeWidth={2.2} aria-hidden='true' />;
 }

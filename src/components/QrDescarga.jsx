@@ -1,15 +1,15 @@
-import { QRCodeSVG } from "qrcode.react";
-import { site } from "../config";
+import { QRCodeSVG } from 'qrcode.react';
+import { site } from '../config';
 
-export default function QrDescarga({ size = 116, fg = "#211733" }) {
+export default function QrDescarga({ size = 116, fg = '#211733' }) {
   return (
-    <div className="qr-box">
+    <div className='qr-box'>
       <QRCodeSVG
         value={site.appStoreUrl || site.urlDescarga}
         size={size}
-        bgColor="#ffffff"
+        bgColor='#ffffff'
         fgColor={fg}
-        level="M"
+        level='M'
         marginSize={0}
       />
     </div>

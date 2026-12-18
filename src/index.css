@@ -22,8 +22,8 @@
   --shadow-m: 0 18px 40px -24px rgba(33, 23, 51, 0.45);
   --shadow-l: 0 40px 80px -48px rgba(33, 23, 51, 0.55);
 
-  --display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
-  --body: "Nunito Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --display: 'Fredoka', 'Trebuchet MS', system-ui, sans-serif;
+  --body: 'Nunito Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
   --page: 1120px;
   --nav-h: 66px;
@@ -33,7 +33,7 @@
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root:not([data-theme='light']) {
     --ground: #171026;
     --surface: #241a3a;
     --surface-2: #2e2247;
@@ -50,7 +50,7 @@
   }
 }
 
-:root[data-theme="dark"] {
+:root[data-theme='dark'] {
   --ground: #171026;
   --surface: #241a3a;
   --surface-2: #2e2247;
@@ -108,12 +108,12 @@ a {
   color: var(--oceano);
 }
 
-:root[data-theme="dark"] a:not(.btn):not(.store) {
+:root[data-theme='dark'] a:not(.btn):not(.store) {
   color: #9fb4ff;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) a:not(.btn):not(.store) {
+  :root:not([data-theme='light']) a:not(.btn):not(.store) {
     color: #9fb4ff;
   }
 }
@@ -153,7 +153,9 @@ a {
   text-decoration: none;
   border: 1px solid transparent;
   cursor: pointer;
-  transition: transform 0.18s ease, border-color 0.18s ease;
+  transition:
+    transform 0.18s ease,
+    border-color 0.18s ease;
 }
 
 .btn-main {
@@ -637,7 +639,7 @@ a {
 }
 
 .redacted::after {
-  content: "?";
+  content: '?';
   position: absolute;
   inset: 0;
   display: grid;
@@ -708,12 +710,12 @@ a {
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .download {
+  :root:not([data-theme='light']) .download {
     border: 1px solid var(--line-strong);
   }
 }
 
-:root[data-theme="dark"] .download {
+:root[data-theme='dark'] .download {
   border: 1px solid var(--line-strong);
 }
 
@@ -748,7 +750,9 @@ a {
   color: var(--ink-soft);
   cursor: pointer;
   padding: 0;
-  transition: color 0.18s ease, border-color 0.18s ease;
+  transition:
+    color 0.18s ease,
+    border-color 0.18s ease;
 }
 
 .theme-toggle:hover {
@@ -955,7 +959,7 @@ a {
 }
 
 .timeline::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 23px;
   top: 14px;
@@ -1283,7 +1287,9 @@ a {
   letter-spacing: 0.06em;
   padding: 7px 11px;
   cursor: pointer;
-  transition: background 0.18s ease, color 0.18s ease;
+  transition:
+    background 0.18s ease,
+    color 0.18s ease;
 }
 
 .lang-toggle button:hover {
@@ -1327,7 +1333,8 @@ a {
     transform: rotate(var(--giro, 0deg)) translateY(var(--alto, 0px));
   }
   50% {
-    transform: rotate(var(--giro, 0deg)) translateY(calc(var(--alto, 0px) - 14px));
+    transform: rotate(var(--giro, 0deg))
+      translateY(calc(var(--alto, 0px) - 14px));
   }
 }
 
@@ -1373,7 +1380,9 @@ a {
 .mini-card,
 .feat,
 .view {
-  transition: transform 0.25s ease, border-color 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    border-color 0.25s ease;
 }
 
 @media (prefers-reduced-motion: no-preference) {

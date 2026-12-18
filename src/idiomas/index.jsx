@@ -1,10 +1,10 @@
-import { createContext, useContext, useEffect, useState } from "react";
-import es from "./es";
-import en from "./en";
-import * as legalEs from "./legal-es";
-import * as legalEn from "./legal-en";
+import { createContext, useContext, useEffect, useState } from 'react';
+import es from './es';
+import en from './en';
+import * as legalEs from './legal-es';
+import * as legalEn from './legal-en';
 
-const CLAVE = "gs-lang";
+const CLAVE = 'gs-lang';
 
 const idiomas = {
   es: { ui: es, legal: legalEs },
@@ -16,7 +16,7 @@ const LangContext = createContext(null);
 function leerGuardado() {
   try {
     const v = localStorage.getItem(CLAVE);
-    return v === "es" || v === "en" ? v : null;
+    return v === 'es' || v === 'en' ? v : null;
   } catch {
     return null;
   }
@@ -32,12 +32,14 @@ function guardar(lang) {
 }
 
 function idiomaDelNavegador() {
-  const nav = navigator.language || "es";
-  return nav.toLowerCase().startsWith("en") ? "en" : "es";
+  const nav = navigator.language || 'es';
+  return nav.toLowerCase().startsWith('en') ? 'en' : 'es';
 }
 
 export function LanguageProvider({ children }) {
-  const [lang, setLangState] = useState(() => leerGuardado() ?? idiomaDelNavegador());
+  const [lang, setLangState] = useState(
+    () => leerGuardado() ?? idiomaDelNavegador(),
+  );
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -56,6 +58,6 @@ export function LanguageProvider({ children }) {
 
 export function useLang() {
   const ctx = useContext(LangContext);
-  if (!ctx) throw new Error("useLang debe usarse dentro de LanguageProvider");
+  if (!ctx) throw new Error('useLang debe usarse dentro de LanguageProvider');
   return ctx;
 }
